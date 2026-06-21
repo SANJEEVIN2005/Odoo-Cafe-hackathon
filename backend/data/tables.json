@@ -1,0 +1,102 @@
+[
+  {
+    "id": "8a938de3-5f3c-4bfc-86e1-ac76432ba4be",
+    "tableNumber": "T1",
+    "seats": 4,
+    "isActive": true,
+    "floorId": "ba49cccc-cd14-4d64-908d-cfbb9e0672ad",
+    "qrToken": "ae0e7971-9ef0-434c-b49c-884417a6d324",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "f73bd509-9629-4b71-a2aa-237f98082126",
+    "tableNumber": "T2",
+    "seats": 4,
+    "isActive": true,
+    "floorId": "ba49cccc-cd14-4d64-908d-cfbb9e0672ad",
+    "qrToken": "a2580061-b261-4278-9d82-236647c00ab9",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "352848f9-4354-48f2-bfed-02e216446ac2",
+    "tableNumber": "T3",
+    "seats": 4,
+    "isActive": true,
+    "floorId": "ba49cccc-cd14-4d64-908d-cfbb9e0672ad",
+    "qrToken": "1359a89e-955f-4536-8f4b-b0b53d4cf21f",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "6d95b7bb-bac4-44f9-bfb2-02662b2ad7e4",
+    "tableNumber": "T4",
+    "seats": 4,
+    "isActive": true,
+    "floorId": "ba49cccc-cd14-4d64-908d-cfbb9e0672ad",
+    "qrToken": "35e06334-0648-4e86-8e5d-4f903df38baf",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "8090b61e-4222-4959-a41c-141fe3023b9c",
+    "tableNumber": "T5",
+    "seats": 4,
+    "isActive": true,
+    "floorId": "ba49cccc-cd14-4d64-908d-cfbb9e0672ad",
+    "qrToken": "f7345b7b-88b9-4054-b366-d7e236f69c3c",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "9a0b6f5a-ebc5-43c7-975e-953c53b40ddc",
+    "tableNumber": "T6",
+    "seats": 4,
+    "isActive": true,
+    "floorId": "ba49cccc-cd14-4d64-908d-cfbb9e0672ad",
+    "qrToken": "16a3b5ea-bf78-4f3e-be41-66080082fcb2",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "32398334-ba8a-4bda-9029-28a0c852fbd9",
+    "tableNumber": "T7",
+    "seats": 2,
+    "isActive": true,
+    "floorId": "aec6dd90-c5c5-41ab-9272-de06e6b42869",
+    "qrToken": "a280957c-3dd9-436e-868b-6db56117534e",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "a0f79c98-c786-4cd9-b78e-6aaf135f3c53",
+    "tableNumber": "T8",
+    "seats": 2,
+    "isActive": true,
+    "floorId": "aec6dd90-c5c5-41ab-9272-de06e6b42869",
+    "qrToken": "a3ceafc8-bed8-459b-8242-68114979d624",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "35036bf9-9146-41c0-af65-d62786e6270c",
+    "tableNumber": "T9",
+    "seats": 2,
+    "isActive": true,
+    "floorId": "aec6dd90-c5c5-41ab-9272-de06e6b42869",
+    "qrToken": "f1c9267a-90df-4737-8e85-a65340e19ba3",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "7f62194f-4deb-4797-a459-47953fab663c",
+    "tableNumber": "T10",
+    "seats": 2,
+    "isActive": true,
+    "floorId": "aec6dd90-c5c5-41ab-9272-de06e6b42869",
+    "qrToken": "b34f15b1-d7b2-4645-b48c-9024cd39e6db",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  }
+]

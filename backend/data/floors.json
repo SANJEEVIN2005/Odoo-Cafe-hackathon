@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ba49cccc-cd14-4d64-908d-cfbb9e0672ad",
+    "name": "Main Floor",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "aec6dd90-c5c5-41ab-9272-de06e6b42869",
+    "name": "Upper Floor",
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "4f5ce18a-7d93-4333-8f66-3c9a4ce1e979",
+    "name": "Admin",
+    "email": "admin@cafe.com",
+    "password": "$2a$10$bdyYvCDjkNa.J8u8Wze2C.4HcPY2yBqc0/hjek3RIBuK9fVSYln1W",
+    "role": "ADMIN",
+    "isActive": true,
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  }
+]

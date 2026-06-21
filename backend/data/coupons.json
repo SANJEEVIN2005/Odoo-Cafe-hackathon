@@ -1,0 +1,20 @@
+[
+  {
+    "id": "10530325-f4ba-4862-8e34-d4faebf6cfd4",
+    "code": "SAVE10",
+    "discountType": "PERCENTAGE",
+    "discountValue": 10,
+    "isActive": true,
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  },
+  {
+    "id": "2eeda56f-e2d5-4e0d-ad47-3675f0c0a7fb",
+    "code": "FLAT50",
+    "discountType": "FIXED",
+    "discountValue": 50,
+    "isActive": true,
+    "createdAt": "2026-06-20T16:57:18.764Z",
+    "updatedAt": "2026-06-20T16:57:18.764Z"
+  }
+]
